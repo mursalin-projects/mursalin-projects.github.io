@@ -589,79 +589,7 @@
       <!-- Horizontal Quick-Jump Project Chromosome Ribbon -->
       <div id="genomeGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
 
-      <!-- Featured Engineering Spotlight: HAMAR Flex-Wing Before/After Morph Slider & Verified Wind-Tunnel Chart -->
-      <div class="glass rounded-2xl p-5 grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
-        <div class="lg:col-span-6 space-y-2.5">
-          <div class="flex items-center justify-between gap-2">
-            <div>
-              <div class="text-[10px] hud-label text-violet-300">Featured Experiment · NACA 3315</div>
-              <h3 class="text-base font-bold text-white">Interactive Morphing Wing Comparison</h3>
-            </div>
-            <span class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-emerald-500/15 text-emerald-300 border border-emerald-400/30">~2.4× Lift</span>
-          </div>
-          <div id="morphCompareWrap" class="relative h-56 sm:h-64 rounded-xl overflow-hidden border border-slate-700/80 bg-slate-950 select-none">
-            <img id="morphAfterImg" src="" alt="Morphed camber state" class="absolute inset-0 w-full h-full object-cover" />
-            <div id="morphBeforeClip" class="absolute inset-0 overflow-hidden" style="width:50%;">
-              <img id="morphBeforeImg" src="" alt="Neutral airfoil state" class="absolute inset-0 w-full h-full object-cover max-w-none" />
-            </div>
-            <div id="morphDivider" class="absolute top-0 bottom-0 w-0.5 bg-sky-300 shadow-[0_0_12px_rgba(56,189,248,0.9)] pointer-events-none" style="left:50%;">
-              <div class="w-7 h-7 rounded-full bg-slate-950 border-2 border-sky-300 text-sky-200 flex items-center justify-center text-[10px] font-bold absolute top-1/2 -translate-y-1/2 -translate-x-1/2 shadow-lg">↔</div>
-            </div>
-            <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-slate-950/85 text-[9.5px] font-mono text-slate-200 border border-slate-700">Neutral (505 mN)</span>
-            <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 text-[9.5px] font-mono text-violet-200 border border-violet-400/40">Morphed (1217 mN)</span>
-            <input id="morphSlider" type="range" min="0" max="100" value="50" aria-label="Drag to compare neutral vs morphed wing" class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize" />
-          </div>
-          <p class="text-[11px] text-slate-400">Drag across the wing to compare neutral camber vs. morphed camber driven by the 2:1 servo gear train.</p>
-        </div>
 
-        <div class="lg:col-span-6 space-y-4">
-          <div class="space-y-1">
-            <div class="text-[10px] hud-label text-sky-300">Verified Wind-Tunnel Data (Poster)</div>
-            <h4 class="text-sm font-semibold text-white">Lift Force &amp; Aerodynamic Efficiency Trade-Off</h4>
-          </div>
-          <div class="space-y-3 text-xs">
-            <div class="p-3 rounded-xl bg-slate-950/70 border border-slate-800 space-y-2">
-              <div class="flex justify-between font-mono text-[11px]">
-                <span class="text-slate-300">Maximum Lift (mN)</span>
-                <span class="text-violet-300 font-semibold">1217 mN vs 505 mN</span>
-              </div>
-              <div class="space-y-1.5">
-                <div class="flex items-center gap-2">
-                  <span class="w-16 text-[10px] font-mono text-slate-400">Morphed</span>
-                  <div class="flex-1 h-3 rounded-full bg-slate-900 overflow-hidden"><div class="h-full rounded-full bg-gradient-to-r from-sky-400 to-violet-400 transition-all duration-700" style="width:100%"></div></div>
-                  <span class="w-14 text-right font-mono text-[10px] text-violet-200">1217 mN</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <span class="w-16 text-[10px] font-mono text-slate-400">Neutral</span>
-                  <div class="flex-1 h-3 rounded-full bg-slate-900 overflow-hidden"><div class="h-full rounded-full bg-slate-500 transition-all duration-700" style="width:41.5%"></div></div>
-                  <span class="w-14 text-right font-mono text-[10px] text-slate-300">505 mN</span>
-                </div>
-              </div>
-            </div>
-            <div class="p-3 rounded-xl bg-slate-950/70 border border-slate-800 space-y-2">
-              <div class="flex justify-between font-mono text-[11px]">
-                <span class="text-slate-300">Peak L/D Efficiency</span>
-                <span class="text-emerald-300 font-semibold">1.91 vs 2.51</span>
-              </div>
-              <div class="space-y-1.5">
-                <div class="flex items-center gap-2">
-                  <span class="w-16 text-[10px] font-mono text-slate-400">Neutral</span>
-                  <div class="flex-1 h-3 rounded-full bg-slate-900 overflow-hidden"><div class="h-full rounded-full bg-emerald-400 transition-all duration-700" style="width:100%"></div></div>
-                  <span class="w-14 text-right font-mono text-[10px] text-emerald-200">2.51</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <span class="w-16 text-[10px] font-mono text-slate-400">Morphed</span>
-                  <div class="flex-1 h-3 rounded-full bg-slate-900 overflow-hidden"><div class="h-full rounded-full bg-amber-400 transition-all duration-700" style="width:76.1%"></div></div>
-                  <span class="w-14 text-right font-mono text-[10px] text-amber-200">1.91</span>
-                </div>
-              </div>
-            </div>
-            <button id="openMorphProjBtn" class="px-3.5 py-2 rounded-lg bg-violet-500/20 hover:bg-violet-500/30 border border-violet-400/35 text-violet-200 text-xs font-semibold transition flex items-center gap-1.5">
-              Inspect HAMAR Flex-Wing DNA Tree <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-            </button>
-          </div>
-        </div>
-      </div>
 
       <!-- About Mursalin Footer Profile Bar -->
       <footer class="glass rounded-2xl p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
@@ -743,6 +671,92 @@
         </div>
 
         <div id="fabCard" class="glass rounded-2xl p-4 space-y-3"></div>
+      </div>
+
+      <!-- Featured Engineering Spotlight: HAMAR Flex-Wing Before/After Morph Slider & Verified Wind-Tunnel Chart -->
+      <div id="morphLabSection" class="hidden xl:col-span-12 glass rounded-2xl p-5 grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+        <div class="lg:col-span-6 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <div class="text-[10px] hud-label text-violet-300">Featured Experiment · NACA 3315</div>
+              <h3 class="text-base font-bold text-white">Interactive Morphing Wing Comparison</h3>
+            </div>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-emerald-500/15 text-emerald-300 border border-emerald-400/30">~2.4× Lift</span>
+          </div>
+          <div id="morphCompareWrap" class="relative h-56 sm:h-64 rounded-xl overflow-hidden border border-slate-700/80 bg-slate-950 select-none cursor-ew-resize touch-none">
+            <img id="morphAfterImg" src="" alt="Morphed camber state" class="absolute inset-0 w-full h-full object-contain bg-slate-950 pointer-events-none" />
+            <div id="morphBeforeClip" class="absolute inset-0 overflow-hidden pointer-events-none" style="width:50%;">
+              <img id="morphBeforeImg" src="" alt="Neutral airfoil state" class="absolute top-0 left-0 h-full object-contain bg-slate-950 max-w-none pointer-events-none" />
+            </div>
+            <div id="morphDivider" class="absolute top-0 bottom-0 w-0.5 bg-sky-300 shadow-[0_0_12px_rgba(56,189,248,0.9)] pointer-events-none" style="left:50%;">
+              <div class="w-8 h-8 rounded-full bg-slate-950 border-2 border-sky-300 text-sky-200 flex items-center justify-center text-xs font-bold absolute top-1/2 -translate-y-1/2 -translate-x-1/2 shadow-lg">↔</div>
+            </div>
+            <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-slate-950/85 text-[9.5px] font-mono text-slate-200 border border-slate-700 pointer-events-none">Neutral (505 mN)</span>
+            <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 text-[9.5px] font-mono text-violet-200 border border-violet-400/40 pointer-events-none">Morphed (1217 mN)</span>
+          </div>
+          <div class="flex items-center gap-2.5 pt-1">
+            <button id="morphShowNeutral" type="button" class="px-2 py-1 rounded-md bg-slate-900 hover:bg-slate-800 border border-slate-700 text-[10px] font-mono text-slate-300 transition">Neutral</button>
+            <input id="morphSlider" type="range" min="0" max="100" value="50" aria-label="Slide to compare neutral vs morphed wing" class="flex-1" />
+            <button id="morphShowMorphed" type="button" class="px-2 py-1 rounded-md bg-violet-500/20 hover:bg-violet-500/30 border border-violet-400/40 text-[10px] font-mono text-violet-200 transition">Morphed</button>
+          </div>
+          <p class="text-[11px] text-slate-400">Drag directly on the photo, use the slider bar, or tap Neutral / Morphed to compare the two camber states.</p>
+        </div>
+
+        <div class="lg:col-span-6 space-y-3.5">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <div class="text-[10px] hud-label text-sky-300">Live Morph Simulator · NACA 3315</div>
+              <h4 class="text-sm font-semibold text-white">Real-Time Lift, L/D &amp; Airfoil Response</h4>
+            </div>
+            <span id="liveMorphPctBadge" class="px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold bg-sky-500/20 text-sky-200 border border-sky-400/35">50% Morphed</span>
+          </div>
+
+          <!-- Live Flexing NACA 3315 Compliant Airfoil SVG -->
+          <div class="rounded-xl bg-slate-950/80 border border-slate-800 px-3 py-2">
+            <svg id="liveAirfoilSvg" viewBox="0 0 420 112" class="w-full h-24"></svg>
+          </div>
+
+          <!-- Live Updating Telemetry Tiles -->
+          <div class="grid grid-cols-3 gap-2">
+            <div class="p-2.5 rounded-xl bg-slate-950/75 border border-slate-800">
+              <div class="text-[9px] font-mono uppercase text-slate-400">Est. Max Lift</div>
+              <div id="liveLiftVal" class="text-base sm:text-lg font-bold font-mono text-violet-300 mt-0.5">861 mN</div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-950/75 border border-slate-800">
+              <div class="text-[9px] font-mono uppercase text-slate-400">Lift Gain</div>
+              <div id="liveGainVal" class="text-base sm:text-lg font-bold font-mono text-sky-300 mt-0.5">1.70×</div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-950/75 border border-slate-800">
+              <div class="text-[9px] font-mono uppercase text-slate-400">Est. Peak L/D</div>
+              <div id="liveLdVal" class="text-base sm:text-lg font-bold font-mono text-emerald-300 mt-0.5">2.21</div>
+            </div>
+          </div>
+
+          <!-- Live Animated Comparison Bars -->
+          <div class="p-3 rounded-xl bg-slate-950/70 border border-slate-800 space-y-2.5 text-xs">
+            <div class="space-y-1">
+              <div class="flex justify-between font-mono text-[10.5px]">
+                <span class="text-slate-300">Lift Force (505 → 1217 mN)</span>
+                <span id="liveLiftSub" class="text-violet-300">861 mN</span>
+              </div>
+              <div class="h-2.5 rounded-full bg-slate-900 overflow-hidden">
+                <div id="liveLiftBar" class="h-full rounded-full bg-gradient-to-r from-sky-400 to-violet-400 transition-all duration-150" style="width:70.7%"></div>
+              </div>
+            </div>
+            <div class="space-y-1">
+              <div class="flex justify-between font-mono text-[10.5px]">
+                <span class="text-slate-300">Peak L/D Efficiency (2.51 → 1.91)</span>
+                <span id="liveLdSub" class="text-emerald-300">2.21</span>
+              </div>
+              <div class="h-2.5 rounded-full bg-slate-900 overflow-hidden">
+                <div id="liveLdBar" class="h-full rounded-full bg-gradient-to-r from-amber-400 to-emerald-400 transition-all duration-150" style="width:88%"></div>
+              </div>
+            </div>
+            <p class="text-[9.5px] text-slate-500 leading-snug">Intermediate values linearly interpolated between your verified poster test points: Neutral (505 mN, L/D 2.51) and Morphed (1217 mN, L/D 1.91).</p>
+          </div>
+
+
+        </div>
       </div>
     </section>
 
@@ -1502,8 +1516,20 @@ Sitemap: https://mursalin-projects.github.io/sitemap.xml</pre>
     }
 
     function renderBreadcrumbs() {
-      const found = findNodeAndPath(selectedId) || { node: treeData, path: [treeData] };
       const el = document.getElementById('breadcrumbs');
+      if (currentTab === 'genome') {
+        el.innerHTML = `<span class="px-1.5 py-0.5 rounded text-white bg-slate-800 font-semibold" style="border-bottom:2px solid #38bdf8">Genome</span>`;
+        return;
+      }
+      const tabLabels = { shared: 'Cross-Links', photos: 'Photos', publish: 'Publish & SEO' };
+      if (tabLabels[currentTab]) {
+        el.innerHTML = `<button data-crumb="root" class="crumb-btn px-1.5 py-0.5 rounded text-slate-400 hover:text-sky-300 transition">Genome</button>
+          <span class="text-slate-600">/</span>
+          <span class="px-1.5 py-0.5 rounded text-white bg-slate-800 font-semibold" style="border-bottom:2px solid #38bdf8">${tabLabels[currentTab]}</span>`;
+        el.querySelector('.crumb-btn')?.addEventListener('click', () => { switchTab('genome'); updateHashLink(true); });
+        return;
+      }
+      const found = findNodeAndPath(selectedId) || { node: treeData, path: [treeData] };
       el.innerHTML = found.path.map((p, idx) => {
         const isLast = idx === found.path.length - 1;
         const c = CAT[p.category] || CAT.structural;
@@ -1511,7 +1537,7 @@ Sitemap: https://mursalin-projects.github.io/sitemap.xml</pre>
           <button data-crumb="${p.id}" class="crumb-btn px-1.5 py-0.5 rounded transition ${isLast ? 'text-white bg-slate-800 font-semibold' : 'text-slate-400 hover:text-sky-300'}" style="${isLast ? 'border-bottom:2px solid ' + c.color : ''}">${p.shortName || p.name}</button>`;
       }).join('');
       el.querySelectorAll('.crumb-btn').forEach(b => b.addEventListener('click', () => {
-        if (b.dataset.crumb === 'root') switchTab('genome');
+        if (b.dataset.crumb === 'root') { switchTab('genome'); updateHashLink(true); }
         else selectNode(b.dataset.crumb);
       }));
     }
@@ -2043,6 +2069,18 @@ Sitemap: https://mursalin-projects.github.io/sitemap.xml</pre>
         renderDnaHelix();
         renderExplodedView('miniExplodeStage', selectedId, explodePct, hoveredPartId);
         renderFabCard(hoveredPartId || selectedId);
+        const ml = document.getElementById('morphLabSection');
+        if (ml) {
+          const showMorph = activeProjectId === 'morphing_wing';
+          ml.classList.toggle('hidden', !showMorph);
+          if (showMorph) {
+            setTimeout(() => {
+              const bImg = document.getElementById('morphBeforeImg');
+              const wrap = document.getElementById('morphCompareWrap');
+              if (bImg && wrap && wrap.clientWidth > 0) bImg.style.width = `${wrap.clientWidth}px`;
+            }, 60);
+          }
+        }
       }
       if (currentTab === 'exploded') {
         renderExplodedView('labExplodeStage', selectedId, explodePct, hoveredPartId);
@@ -2529,13 +2567,78 @@ Sitemap: https://mursalin-projects.github.io/sitemap.xml</pre>
       const syncW = () => { bImg.style.width = `${wrap.clientWidth}px`; };
       syncW();
       window.addEventListener('resize', syncW);
-      slider.addEventListener('input', (e) => {
-        const v = e.target.value;
-        clip.style.width = `${v}%`;
-        div.style.left = `${v}%`;
+      const updateMorphTelemetry = (morphPct) => {
+        const f = Math.max(0, Math.min(1, morphPct / 100));
+        // Verified poster endpoints: Neutral = 505 mN, L/D 2.51 | Morphed = 1217 mN, L/D 1.91
+        const lift = Math.round(505 + (1217 - 505) * f);
+        const ld = (2.51 + (1.91 - 2.51) * f).toFixed(2);
+        const gain = (lift / 505).toFixed(2);
+
+        const pctBadge = document.getElementById('liveMorphPctBadge');
+        if (pctBadge) pctBadge.textContent = `${Math.round(morphPct)}% Morphed`;
+        const lv = document.getElementById('liveLiftVal');
+        if (lv) lv.textContent = `${lift} mN`;
+        const gv = document.getElementById('liveGainVal');
+        if (gv) gv.textContent = `${gain}×`;
+        const ldv = document.getElementById('liveLdVal');
+        if (ldv) ldv.textContent = `${ld}`;
+        const lsub = document.getElementById('liveLiftSub');
+        if (lsub) lsub.textContent = `${lift} mN`;
+        const ldsub = document.getElementById('liveLdSub');
+        if (ldsub) ldsub.textContent = `${ld}`;
+        const lbar = document.getElementById('liveLiftBar');
+        if (lbar) lbar.style.width = `${((lift / 1217) * 100).toFixed(1)}%`;
+        const ldbar = document.getElementById('liveLdBar');
+        if (ldbar) ldbar.style.width = `${((Number(ld) / 2.51) * 100).toFixed(1)}%`;
+
+        // Live flexing NACA 3315 compliant airfoil SVG
+        const svg = document.getElementById('liveAirfoilSvg');
+        if (svg) {
+          const bend = 2 + f * 36;
+          svg.innerHTML = `
+            <line x1="22" y1="54" x2="395" y2="54" stroke="rgba(148,163,184,0.22)" stroke-dasharray="4 4" stroke-width="1"/>
+            <!-- Nose D-Box -->
+            <path d="M 48 54 Q 62 24 156 29 L 156 76 Q 62 78 48 54 Z" fill="rgba(167,139,250,0.22)" stroke="#c4b5fd" stroke-width="1.8"/>
+            <!-- Upper & Lower Flexible Skins -->
+            <path d="M 156 29 Q 258 ${29 + bend*0.42} 368 ${54 + bend}" fill="none" stroke="#e0f2fe" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M 156 76 Q 258 ${76 + bend*0.42} 368 ${54 + bend}" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+            <!-- Triangular Compliant Truss -->
+            <polyline points="156,76 190,${32+bend*0.14} 226,${72+bend*0.28} 262,${37+bend*0.44} 298,${68+bend*0.62} 334,${44+bend*0.8} 368,${54+bend}" fill="none" stroke="#a78bfa" stroke-width="1.8"/>
+            <!-- Airflow streamline indicator -->
+            <path d="M 16 42 Q 150 ${14+bend*0.1} 390 ${48+bend*0.85}" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.2" class="helix-pulse"/>
+            <text x="102" y="57" text-anchor="middle" fill="#e0f2fe" font-size="8.2" font-family="JetBrains Mono,monospace">D-BOX</text>
+            <text x="368" y="${44+bend}" text-anchor="end" fill="#c4b5fd" font-size="8" font-family="JetBrains Mono,monospace">Δ=${Math.round(bend)}°</text>
+          `;
+        }
+      };
+
+      const setSplit = (pct) => {
+        // pct = 0 (Neutral) .. 100 (Morphed)
+        const v = Math.max(0, Math.min(100, Number(pct)));
+        clip.style.width = `${100 - v}%`;
+        div.style.left = `${100 - v}%`;
+        slider.value = v;
+        updateMorphTelemetry(v);
+      };
+      setSplit(50);
+      slider.addEventListener('input', (e) => setSplit(e.target.value));
+      document.getElementById('morphShowNeutral')?.addEventListener('click', () => setSplit(0));
+      document.getElementById('morphShowMorphed')?.addEventListener('click', () => setSplit(100));
+      let dragging = false;
+      const updateFromPtr = (e) => {
+        const r = wrap.getBoundingClientRect();
+        if (r.width <= 0) return;
+        setSplit((1 - ((e.clientX - r.left) / r.width)) * 100);
+      };
+      wrap.addEventListener('pointerdown', (e) => {
+        dragging = true;
+        wrap.setPointerCapture?.(e.pointerId);
+        updateFromPtr(e);
       });
+      wrap.addEventListener('pointermove', (e) => { if (dragging) updateFromPtr(e); });
+      wrap.addEventListener('pointerup', () => { dragging = false; });
+      wrap.addEventListener('pointercancel', () => { dragging = false; });
     }
-    document.getElementById('openMorphProjBtn')?.addEventListener('click', () => openProject('morphing_wing'));
 
     // --- Compare Two Projects Modal ---
     const cmpModal = document.getElementById('compareModal');
