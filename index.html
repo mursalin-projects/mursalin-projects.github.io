@@ -101,6 +101,7 @@
     }
     #globalDnaBgWrap {
       position: fixed;
+      transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1);
       inset: 0;
       z-index: 0;
       pointer-events: none;
@@ -1696,7 +1697,7 @@ Sitemap: https://mursalin-projects.github.io/sitemap.xml</pre>
       for (let i = 0; i <= 54; i++) {
         const t = i / 54;
         const y = 38 + t * (H - 76);
-        const a = t * Math.PI * 2.8;
+        const a = t * Math.PI * 1.5;
         pathA += (i === 0 ? 'M' : 'L') + `${(cx + Math.sin(a) * amp).toFixed(1)},${y.toFixed(1)} `;
         pathB += (i === 0 ? 'M' : 'L') + `${(cx - Math.sin(a) * amp).toFixed(1)},${y.toFixed(1)} `;
       }
@@ -1706,7 +1707,7 @@ Sitemap: https://mursalin-projects.github.io/sitemap.xml</pre>
 
       subs.forEach((sub, idx) => {
         const y = topPad + idx * rowH + 20;
-        const a = ((y - 38) / (H - 76)) * Math.PI * 2.8;
+        const a = ((y - 38) / (H - 76)) * Math.PI * 1.5;
         const isLeft = idx % 2 === 0;
         const nodeX = isLeft ? 128 : W - 128;
         const anchorX = isLeft ? cx - Math.abs(Math.sin(a)) * (amp * 0.85) - 18 : cx + Math.abs(Math.sin(a)) * (amp * 0.85) + 18;
@@ -2513,8 +2514,9 @@ Sitemap: https://mursalin-projects.github.io/sitemap.xml</pre>
     const _origSwitchTab = switchTab;
     switchTab = function(tab) {
       _origSwitchTab(tab);
-      // Full-page DNA runs continuously behind every tab
-      if (tab === 'dna') setTimeout(() => startRealisticDna('dnaParticleCanvas', { diagonal: false, radius: 108, segments: 56, strandDensity: 6, dustCount: 150, bokehCount: 36, speed: 0.0044 }), 60);
+      const bgWrap = document.getElementById('globalDnaBgWrap');
+      if (bgWrap) bgWrap.style.opacity = (tab === 'genome') ? '1' : '0';
+      if (tab === 'dna') setTimeout(() => startRealisticDna('dnaParticleCanvas', { diagonal: false, radius: 108, segments: 56, strandDensity: 6, dustCount: 150, bokehCount: 36, turns: 1.5, speed: 0.0044 }), 60);
     };
 
     // --- Subtle Optional Tactile Sound (Web Audio API, muted by default) ---
